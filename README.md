@@ -1,6 +1,6 @@
 # tremor-test-infrastructure
 
-Test infrastructure for [Tremor](https://github.com/sjgmdcx/tremor), the chaos-as-code runner. It holds the infrastructure as code that gives Tremor safe, non-production targets to test against. Pre-built experiments live in [tremor-experiments](https://github.com/sjgmdcx/tremor-experiments).
+Test infrastructure for [Tremor](https://github.com/sjgmdcx/tremor), the chaos-as-code runner. It holds the infrastructure as code that gives Tremor safe, non-production targets to test against. Pre-built experiments will live in [tremor-experiments](https://github.com/sjgmdcx/tremor-experiments).
 
 Everything here was moved out of the Tremor repository with its commit history. Each moved commit names the Tremor commit it came from.
 
