@@ -174,9 +174,9 @@ resource "aws_cloudwatch_event_rule" "fis_state_change" {
 }
 
 resource "aws_cloudwatch_event_target" "queue" {
-  rule = aws_cloudwatch_event_rule.fis_state_change.name
-  arn  = aws_sqs_queue.state_changes.arn
-  id   = "fis-state-changes-queue"
+  rule      = aws_cloudwatch_event_rule.fis_state_change.name
+  arn       = aws_sqs_queue.state_changes.arn
+  target_id = "fis-state-changes-queue"
 }
 
 output "experiment_template_id" {
