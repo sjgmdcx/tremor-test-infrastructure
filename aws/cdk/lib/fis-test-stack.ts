@@ -1,5 +1,5 @@
 // Test resources for the Tremor AWS FIS integration (feature 9).
-// Equivalent to infra/aws/cloudformation/fis-test.yaml. Non-production accounts only.
+// Equivalent to aws/cloudformation/fis-test.yaml. Non-production accounts only.
 import * as cdk from "aws-cdk-lib";
 import * as ec2 from "aws-cdk-lib/aws-ec2";
 import * as events from "aws-cdk-lib/aws-events";

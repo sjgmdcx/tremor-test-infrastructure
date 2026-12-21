@@ -1,5 +1,5 @@
 # Test resources for the Tremor AWS FIS integration (feature 9).
-# Equivalent to infra/aws/cloudformation/fis-test.yaml. Non-production accounts only.
+# Equivalent to aws/cloudformation/fis-test.yaml. Non-production accounts only.
 
 terraform {
   required_version = ">= 1.6"
