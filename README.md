@@ -1,3 +1,5 @@
+<h1><img src="docs/brand/tremor-banner.svg" alt="Tremor: Chaos-as-Code for Kubernetes" width="100%"></h1>
+
 # tremor-test-infrastructure
 
 Test infrastructure for [Tremor](https://github.com/sjgmdcx/tremor), the chaos-as-code runner. It holds the infrastructure as code that gives Tremor safe, non-production targets to test against. Pre-built experiments will live in [tremor-experiments](https://github.com/sjgmdcx/tremor-experiments).
